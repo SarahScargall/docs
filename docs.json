@@ -1,7 +1,7 @@
 {
   "$schema": "https://mintlify.com/docs.json",
-  "theme": "mint",
-  "name": "Mint Starter Kit",
+  "theme": "palm",
+  "name": "MemMachine Documentation",
   "colors": {
     "primary": "#16A34A",
     "light": "#07C983",
@@ -11,41 +11,46 @@
   "navigation": {
     "tabs": [
       {
-        "tab": "Guides",
+        "tab": "Docs",
         "groups": [
           {
-            "group": "Getting started",
+            "group": "Getting Started",
+            "icon": "rocket",
             "pages": [
-              "index",
-              "quickstart",
-              "development"
+              "getting_started/introduction",
+              "getting_started/quickstart",
+              "getting_started/faqs"
             ]
           },
           {
-            "group": "Customization",
+            "group": "Core Concepts",
+            "icon": "brain",
             "pages": [
-              "essentials/settings",
-              "essentials/navigation"
+              "core_concepts/agentic_workflow",
+              "core_concepts/agentic_memory"
             ]
           },
           {
-            "group": "Writing content",
+            "group": "Personalized Memory",
+            "icon": "clipboard-user",
             "pages": [
-              "essentials/markdown",
-              "essentials/code",
-              "essentials/images",
-              "essentials/reusable-snippets"
+              "personal_memory/overview"
             ]
           },
           {
-            "group": "AI tools",
+            "group": "Open Source",
+            "icon": "globe",
             "pages": [
-              "ai-tools/cursor",
-              "ai-tools/claude-code",
-              "ai-tools/windsurf"
+              "open_source/overview",
+              "open_source/quickstart",
+              "open_source/features",
+              "open_source/graph",
+              "open_source/embedding",
+              "open_source/databases",
+              "open_source/reranker"
             ]
           }
-        ]
+        ]  
       },
       {
         "tab": "API reference",
@@ -72,12 +77,12 @@
       "anchors": [
         {
           "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
+          "href": "https://docs.memmachine.ai/",
           "icon": "book-open-cover"
         },
         {
           "anchor": "Community",
-          "href": "https://mintlify.com/community",
+          "href": "https://memmachine.ai/community",
           "icon": "slack"
         },
         {
@@ -119,9 +124,8 @@
   },
   "footer": {
     "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
+      "x": "https://x.com/memmachine",
+      "github": "https://github.com/memmachine"
     }
   }
 }
