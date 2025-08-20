@@ -71,6 +71,23 @@
             ]
           }
         ]
+      },
+      {
+        "tab": "Examples",
+        "groups": [
+          {
+            "group": "Examples",
+            "pages": [
+              "examples/introduction"
+            ]
+          },
+          {
+            "group": "Use Case Examples",
+            "pages": [
+              "examples/sdkpython"
+            ]
+          }
+        ]
       }
     ],
     "global": {
