@@ -26,6 +26,7 @@
             "group": "Core Concepts",
             "icon": "brain",
             "pages": [
+              "core_concepts/index",
               "core_concepts/agentic_workflow",
               "core_concepts/agentic_memory"
             ]
@@ -41,7 +42,7 @@
             "group": "Open Source",
             "icon": "globe",
             "pages": [
-              "open_source/overview",
+              "open_source/introduction",
               "open_source/quickstart",
               "open_source/features",
               "open_source/graph",
@@ -104,7 +105,7 @@
         },
         {
           "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
+          "href": "https://memmachine.ai/blog",
           "icon": "newspaper"
         }
       ]
@@ -118,7 +119,7 @@
     "links": [
       {
         "label": "Support",
-        "href": "mailto:hi@mintlify.com"
+        "href": "mailto:support@memmachine.ai"
       }
     ],
     "primary": {
