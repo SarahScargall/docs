@@ -36,7 +36,21 @@ For more information, check out our [Embedder](./embedding.mdx) section.
 
 ## bm25
 
-Stuff about bm25
+BM25 (Best Matching 25) is a classic and highly effective statistical search algorithm used for keyword-based ranking. It's a foundational component in many traditional search engines and is a form of lexical search, meaning it primarily focuses on matching words and their frequencies.
+
+Here's how it generally works:
+ - It scores documents based on how well the terms in a query appear within them.
+ - It considers:
+     - **Term Frequency** (TF): How often a query term appears in a document. More frequent means more relevant.
+     - **Inverse Document Frequency** (IDF): How rare a query term is across all documents. Rarer terms get more weight, as they're more discriminative.
+     - **Document Length**: It penalizes very long documents for having high term frequencies, assuming they might be less focused.
+
+The result is a relevance score that orders documents based on the statistical match of keywords.
+
+**BM25** often acts as the first stage of retrieval in a two-stage (or multi-stage) pipeline:
+ - **Initial Retrieval** (BM25's Role): When an AI agent receives a query, BM25 (or a similar lexical search) is used to quickly and efficiently sift through a large corpus of memory chunks or documents. It identifies a broad set of items that contain the query's keywords, providing a good initial filter. BM25 is generally very fast and computationally inexpensive, making it ideal for this initial "candidate generation" step.
+
+ - **Re-ranking** (Re-ranker's Role): The re-ranker then takes this smaller, more manageable set of documents (e.g., the top 50 or 100) returned by BM25 and uses it to efficiently re-rank results.
 
 ## Identity
 
