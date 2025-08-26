@@ -81,12 +81,6 @@
             "pages": [
               "examples/introduction"
             ]
-          },
-          {
-            "group": "Use Case Examples",
-            "pages": [
-              "examples/sdkpython"
-            ]
           }
         ]
       }

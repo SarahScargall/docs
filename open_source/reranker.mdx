@@ -4,17 +4,35 @@ description: "Help your agents understand relationships and retrieve context"
 icon: "medal"
 ---
 
-## We'll throw our Reranker stuff here.
+## The Re-Ranker: MemMachine's Precision Tuner
 
-throw throw
+Imagine your MemMachine-powered AI agent has a vast library of past conversations, facts, and user preferences - its memory! When a user asks a question, MemMachine quickly pulls out a stack of potentially relevant "books" from this library. While this initial retrieval is fast and broad, not every book on that stack is equally important or directly relevant to the user's *exact* question. This is where the **re-ranker** steps in!
 
-## Crossencoder
+### What a Re-Ranker Does for MemMachine Output
 
-stuff about Crossencoder
+The re-ranker is a clever, sophisticated part of MemMachine that acts like a **super-efficient librarian** who deeply understands your user's specific query. It takes that initial stack of retrieved memory chunks and carefully re-reads each one in the context of the user's original question. Its job is to **reorder these memory items**, pushing the most relevant and precise pieces of information right to the very top.
+
+Think of it this way:
+- **Initial Retrieval:** Finds *all* the books related to "cats."
+- **Re-ranker:** Finds the specific book about "Siamese cat grooming tips" when the user asked, "How do I brush my Siamese cat?" – putting it first, even if other cat books were also retrieved.
+
+## Cross-encoder
+
+A cross-encoder is a neural network model, typically based on the transformer architecture (like BERT, RoBERTa, etc.), that is specifically designed to assess the similarity or relevance between two pieces of text by encoding them together in a single pass.
+
+Here's how it generally works:
+
+1. It takes the full query and the full document/memory chunk as a single input.
+2. The model then processes these two inputs jointly, allowing for deep, token-level interactions between every word in the query and every word in the document. ***This is where the "cross" in cross-encoder comes from*** - it cross-attends between the query and the document.
+3. Finally, it outputs a single score indicating the relevance or similarity of that specific query-document pair.
+
+Cross-encoders make excellent re-rankers because their architecture is perfectly suited for the task of deeply comparing a query to a document.
 
 ## Embedder
 
-Stuff about Embedder
+An **embedder** (or embedding model) is an AI model that takes input data, typically text (but also images, audio, etc.), and transforms it into a dense numerical vector called an embedding. This vector captures the semantic meaning and context of the input. Texts with similar meanings will have embeddings that are "close" to each other in this multi-dimensional vector space.
+
+For more information, check out our [Embedder](./embedding.mdx) section.
 
 ## bm25
 
