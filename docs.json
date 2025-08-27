@@ -42,13 +42,14 @@
             "group": "Open Source",
             "icon": "globe",
             "pages": [
-              "open_source/introduction",
-              "open_source/quickstart",
-              "open_source/features",
-              "open_source/graph",
-              "open_source/embedding",
-              "open_source/databases",
-              "open_source/reranker"
+             "open_source/introduction",
+             "open_source/quickstart",
+             "open_source/features",
+             "open_source/configuration",
+             "open_source/graph",
+             "open_source/embedding",
+             "open_source/databases",
+             "open_source/reranker"
             ]
           }
         ]  
