@@ -3,9 +3,9 @@
   "theme": "palm",
   "name": "MemMachine Documentation",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#005eb9",
+    "light": "#429cf1",
+    "dark": "#a8bacb"
   },
   "favicon": "favicon.ico",
   "navigation": {
@@ -26,7 +26,6 @@
             "group": "Core Concepts",
             "icon": "brain",
             "pages": [
-              "core_concepts/index",
               "core_concepts/agentic_workflow",
               "core_concepts/agentic_memory"
             ]
@@ -107,8 +106,8 @@
     }
   },
   "logo": {
-    "light": "/logo/hippo.png",
-    "dark": "/logo/hippo.png"
+    "light": "/logo/memmachine-blue-logo-banner.png",
+    "dark": "/logo/memmachine-white-logo-banner.png"
   },
   "navbar": {
     "links": [
