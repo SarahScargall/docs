@@ -68,6 +68,13 @@ At its heart, RRF works by giving a reciprocal score to each item based on its p
 
 For each item across all the initial ranked lists, RRF sums up these individual reciprocal scores. The final combined list is then ordered by these total scores, with items receiving a high score from multiple lists (or a very high score from just one) rising to the top. This process effectively merges the strengths of different retrieval approaches into one robust ranking.
 
-### How do I Configure which Embedder to use?
+## How do I Configure which Re-Ranker to use?
+
+To configure which re-ranker you wish to use, add the following to the MemMachine config file:
+
+```bash
+add command for configuration value here
+```
+
 
 
