@@ -31,10 +31,12 @@
             ]
           },
           {
-            "group": "Personalized Memory",
+            "group": "Profiler Engine",
             "icon": "clipboard-user",
             "pages": [
-              "personal_memory/overview"
+              "profiler_engine/overview",
+              "profiler_engine/install_guide",
+              "profiler_engine/configuration"
             ]
           },
           {

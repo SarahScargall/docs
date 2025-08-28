@@ -16,9 +16,13 @@ Think of it this way:
 - **Initial Retrieval:** Finds *all* the books related to "cats."
 - **Re-ranker:** Finds the specific book about "Siamese cat grooming tips" when the user asked, "How do I brush my Siamese cat?" – putting it first, even if other cat books were also retrieved.
 
-## Cross-encoder
+## Supported MemMachine Re-Rankers
 
-A cross-encoder is a neural network model, typically based on the transformer architecture (like BERT, RoBERTa, etc.), that is specifically designed to assess the similarity or relevance between two pieces of text by encoding them together in a single pass.
+MemMachine supports several different re-rankers.  Each has strengths and weaknesses, and can be configured speicific to your use case.
+
+### Cross-encoder
+
+Cross-encoder is a neural network model, typically based on the transformer architecture (like BERT, RoBERTa, etc.), that is specifically designed to assess the similarity or relevance between two pieces of text by encoding them together in a single pass.
 
 Here's how it generally works:
 
@@ -28,13 +32,13 @@ Here's how it generally works:
 
 Cross-encoders make excellent re-rankers because their architecture is perfectly suited for the task of deeply comparing a query to a document.
 
-## Embedder
+### Embedder
 
 An **embedder** (or embedding model) is an AI model that takes input data, typically text (but also images, audio, etc.), and transforms it into a dense numerical vector called an embedding. This vector captures the semantic meaning and context of the input. Texts with similar meanings will have embeddings that are "close" to each other in this multi-dimensional vector space.
 
 For more information, check out our [Embedder](./embedding.mdx) section.
 
-## bm25
+### BM25
 
 BM25 (Best Matching 25) is a classic and highly effective statistical search algorithm used for keyword-based ranking. It's a foundational component in many traditional search engines and is a form of lexical search, meaning it primarily focuses on matching words and their frequencies.
 
@@ -52,12 +56,18 @@ The result is a relevance score that orders documents based on the statistical m
 
  - **Re-ranking** (Re-ranker's Role): The re-ranker then takes this smaller, more manageable set of documents (e.g., the top 50 or 100) returned by BM25 and uses it to efficiently re-rank results.
 
-## Identity
+### Identity
 
-Stuff about Identity
+In computing and mathematics, an "identity" operation simply means that **the output is exactly the same as the input**, with no changes or transformations applied. If you were to have an "Identity reranker," it would take a list of retrieved items and return them in the exact same order, without modifying their scores or sequence.
 
-## RRFHybride
+To MemMachine, if the reranker configuration value is set to Identity, it will work without a reranker.  This can be used on systems with less power or minimal configurations to skip the reranker stage of MemMachine work.
 
-Stuff about RRFHybride
+### RRFHybride
 
-## Configuration Considerations
+At its heart, RRF works by giving a reciprocal score to each item based on its position (rank) in every individual list it appears in. Items ranked higher in any list receive a stronger reciprocal score.
+
+For each item across all the initial ranked lists, RRF sums up these individual reciprocal scores. The final combined list is then ordered by these total scores, with items receiving a high score from multiple lists (or a very high score from just one) rising to the top. This process effectively merges the strengths of different retrieval approaches into one robust ranking.
+
+### How do I Configure which Embedder to use?
+
+
