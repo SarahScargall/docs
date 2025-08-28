@@ -48,7 +48,8 @@
              "open_source/graph",
              "open_source/embedding",
              "open_source/databases",
-             "open_source/reranker"
+             "open_source/reranker",
+             "open_source/community"
             ]
           }
         ]  
@@ -59,7 +60,7 @@
           {
             "group": "API documentation",
             "pages": [
-              "api-reference/introduction"
+              "api_reference/introduction"
             ]
           },
           {
