@@ -31,26 +31,13 @@
             ]
           },
           {
-            "group": "Profiler Engine",
-            "icon": "clipboard-user",
-            "pages": [
-              "profiler_engine/overview",
-              "profiler_engine/install_guide",
-              "profiler_engine/configuration"
-            ]
-          },
-          {
             "group": "Open Source",
             "icon": "globe",
             "pages": [
              "open_source/introduction",
-             "open_source/quickstart",
-             "open_source/features",
              "open_source/configuration",
-             "open_source/graph",
-             "open_source/embedding",
+             "open_source/memory_types",
              "open_source/databases",
-             "open_source/reranker",
              "open_source/community"
             ]
           }
@@ -60,13 +47,30 @@
         "tab": "API reference",
         "groups": [
           {
-            "group": "API documentation",
+            "group": "API Documentation",
             "pages": [
-              "api_reference/introduction"
+              "api_reference/intro"
             ]
           },
           {
-            "group": "Endpoint examples",
+            "group": "Python SDK",
+            "pages": [
+              "api_reference/intro",
+              "api_reference/python/episodic_memory",
+              "api_reference/python/episodic_memory_manager"
+            ]
+          },
+          {
+            "group": "MCP Server",
+            "pages": [
+              "api-reference/endpoint/get",
+              "api-reference/endpoint/create",
+              "api-reference/endpoint/delete",
+              "api-reference/endpoint/webhook"
+            ]
+          },
+          {
+            "group": "RESTful API",
             "pages": [
               "api-reference/endpoint/get",
               "api-reference/endpoint/create",
